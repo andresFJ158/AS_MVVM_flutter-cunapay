@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Fondo verde de la app -->
+    <item>
+        <color android:color="@color/splash_background"/>
+    </item>
+    <!-- Logo más grande - usando scale para aumentar el tamaño -->
+    <item android:drawable="@drawable/splash_scaled" android:gravity="center"/>
+</layer-list>

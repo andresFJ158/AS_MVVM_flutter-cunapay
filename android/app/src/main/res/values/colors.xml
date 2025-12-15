@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Color verde primario de la app -->
+    <color name="splash_background">#086046</color>
+    <!-- Color de fondo del adaptive icon -->
+    <color name="ic_launcher_background">#086046</color>
+</resources>
